@@ -1,0 +1,36 @@
+# Local data and GIS sidecars
+/data/raw/
+/data/processed/
+/data/interim/
+*.aux.xml
+*.ovr
+*.qgz~
+*.qgs~
+
+# Local Python environments and caches
+.venv/
+venv/
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model checkpoints and training logs
+*.pth
+*.pt
+*.ckpt
+/runs/
+/wandb/
+
+# Keep notebooks, result figures and CSV summaries under version control.
