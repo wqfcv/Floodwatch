@@ -1,7 +1,22 @@
-# FloodWatch v0.1 | Python 3.11 | VS Code + Jupyter
+# FloodWatch v0.2
+# Python 3.11
+
 --only-binary=rasterio
+
+# Geospatial data processing
 rasterio==1.4.4
+
+# Numerical and statistical analysis
 numpy>=1.26,<3
 pandas>=2.1,<4
+scipy>=1.11
+
+# Image processing
+scikit-image>=0.22
+
+# Visualisation
 matplotlib>=3.8,<4
+seaborn>=0.13
+
+# Jupyter environment
 ipykernel>=6.29,<8
